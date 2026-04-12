@@ -1,0 +1,4 @@
+def my_function(spring, summer):
+    print("The weather is very good today! The sun is shining and the temperature is perfect for outdoor activities. It's a great day to go for a walk, have a picnic, or simply enjoy the fresh air. Make sure to stay hydrated and wear sunscreen if you're spending time outside. Enjoy the beautiful weather! ☀️🌳😊",spring)
+    print("The weather is very HOT today! The sun is blazing and the temperature is soaring. It's important to stay cool and hydrated during this time. Consider staying indoors or finding shade if you need to be outside. Don't forget to wear light clothing and apply sunscreen to protect your skin from the intense sun rays. Stay safe and enjoy the summer vibes! ☀️🔥😎",summer)
+my_function("spring","summer")
